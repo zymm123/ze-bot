@@ -1,0 +1,13 @@
+{
+  "name": "ze-bot",
+  "version": "1.0.0",
+  "description": "Ze Bot WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "os-utils": "^0.0.14",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}
